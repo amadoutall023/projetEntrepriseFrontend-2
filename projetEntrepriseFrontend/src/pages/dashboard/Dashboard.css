@@ -1,0 +1,112 @@
+/* Animations pour le Dashboard */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.dashboard-header {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.kpi-card-1 {
+  animation: fadeInUp 0.8s ease-out 0.1s both;
+}
+
+.kpi-card-2 {
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.kpi-card-3 {
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.kpi-card-4 {
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.chart-card-1 {
+  animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+.chart-card-2 {
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.activities-card {
+  animation: fadeInUp 0.8s ease-out 0.7s both;
+}
+
+.kpi-card:hover {
+  animation: pulse 2s infinite;
+}
+
+.gradient-bg {
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .dashboard-header {
+    padding: 2rem 1rem !important;
+  }
+
+  .kpi-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+}
+
+/* Custom scrollbar */
+.activities-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.activities-list::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+}
+
+.activities-list::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 3px;
+}
+
+.activities-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.5);
+}
